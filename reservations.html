@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8B1E24">
+  <title>Table Reservations | Vivano Grill — Shibpur, Howrah</title>
+  <meta name="description" content="Request a table reservation at Vivano Grill, Belepole, Shibpur, Howrah or book directly through District, Zomato, or EazyDiner.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%238B1E24'/%3E%3Cpath d='M15 14L24 35L33 14' stroke='%23FFF7ED' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/pages-commerce.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body data-page="reservations">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs"><a href="index.html">Home</a> <span>/</span> <span>Reservations</span></div>
+        <h1>Book a Table at Vivano Grill</h1>
+        <p class="section-subtitle">Select your date, party size, and available slot (restaurant closes at 10:30 PM), or use our verified partner booking links.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid grid-2" style="gap:24px;align-items:start;">
+        <form id="reservation-form" class="card form-grid">
+          <h2>Table Reservation Request</h2>
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="res-date">Date *</label>
+              <input id="res-date" name="date" type="date" class="input" required>
+            </div>
+            <div class="field">
+              <label for="res-guests">Number of Guests *</label>
+              <select id="res-guests" name="guests" class="select"></select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Select Time Slot *</label>
+            <input id="res-time" type="hidden" name="time">
+            <div id="res-slots-grid" class="pill-row wrap-desktop"></div>
+          </div>
+
+          <div class="field">
+            <label for="res-seating">Seating Preference</label>
+            <select id="res-seating" name="seating" class="select"></select>
+          </div>
+
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="res-name">Your Name *</label>
+              <input id="res-name" name="name" class="input" required>
+            </div>
+            <div class="field">
+              <label for="res-phone">Phone Number *</label>
+              <input id="res-phone" name="phone" type="tel" class="input" required placeholder="+91 98XXXXXXXX">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="res-email">Email (Optional)</label>
+            <input id="res-email" name="email" type="email" class="input">
+          </div>
+
+          <div class="field">
+            <label for="res-requests">Special Requests (Optional)</label>
+            <textarea id="res-requests" name="requests" class="textarea" placeholder="Birthday celebration, high chair, quiet corner..."></textarea>
+          </div>
+
+          <div id="res-feedback"></div>
+
+          <button type="submit" class="btn btn-primary btn-block">Submit Reservation Request</button>
+        </form>
+
+        <div style="display:grid;gap:20px;">
+          <div class="card">
+            <h3>Official Partner Table Booking &amp; Direct Call</h3>
+            <p class="text-sm text-muted">Vivano Grill is listed on District by Zomato, Zomato Dining, and EazyDiner. You can also call the restaurant desk directly.</p>
+            <div id="res-partner-links" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;"></div>
+          </div>
+
+          <div class="card">
+            <h3>Your Recent Reservation Requests</h3>
+            <div id="res-history-list" class="mt-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

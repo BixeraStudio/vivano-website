@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8B1E24">
+  <title>Order Tracking | Vivano Grill</title>
+  <meta name="description" content="Track your direct Vivano Grill order request using your reference number or phone number.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%238B1E24'/%3E%3Cpath d='M15 14L24 35L33 14' stroke='%23FFF7ED' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/pages-commerce.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body data-page="order-tracking">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs"><a href="index.html">Home</a> <span>/</span> <span>Order Tracking</span></div>
+        <h1>Track Your Order</h1>
+        <p class="section-subtitle">Enter your Vivano Grill order reference (e.g. VG-ORD-123456) or phone number used at checkout.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:760px;">
+        <form id="track-order-form" class="card mb-3" style="display:flex;gap:10px;flex-wrap:wrap;">
+          <input name="query" class="input" style="flex:1;min-width:220px;" placeholder="Enter Order Ref (VG-ORD-...) or Phone Number" required>
+          <button type="submit" class="btn btn-primary">Find Order</button>
+        </form>
+        <div id="track-order-result"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

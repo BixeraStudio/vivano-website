@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8B1E24">
+  <title>Admin Dashboard | Vivano Grill</title>
+  <meta name="description" content="Manage menu items, prices, orders, reservations, coupons, gallery, and restaurant settings for Vivano Grill.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%238B1E24'/%3E%3Cpath d='M15 14L24 35L33 14' stroke='%23FFF7ED' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/pages-commerce.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body data-page="admin">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs"><a href="index.html">Home</a> <span>/</span> <span>Admin Dashboard</span></div>
+        <h1>Vivano Grill Admin Dashboard</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Passcode Gate -->
+        <div id="admin-auth-gate" class="card" style="max-width:460px;margin-inline:auto;">
+          <h2>Admin Sign In</h2>
+          <p class="text-sm text-muted">Enter the administrator passcode to manage menu items, prices, orders, reservations, and platform settings.</p>
+          <form id="admin-login-form" class="form-grid mt-2">
+            <div class="field">
+              <label for="admin-passcode">Passcode</label>
+              <input id="admin-passcode" type="password" class="input" required placeholder="Enter passcode">
+            </div>
+            <div id="admin-login-error" class="text-sm" style="color:#FCA5A5;"></div>
+            <button type="submit" class="btn btn-primary btn-block">Unlock Dashboard</button>
+          </form>
+          <div class="notice mt-3 text-sm">
+            <strong>Initial Setup Passcode:</strong> <code>vivano711104</code> (you can change it in Settings once signed in). Note: in pure static mode without a backend server, admin changes are stored in this browser's <code>localStorage</code>.
+          </div>
+        </div>
+
+        <!-- Admin App -->
+        <div id="admin-app" style="display:none;">
+          <div class="pill-row wrap-desktop mb-3">
+            <button type="button" class="filter-pill active" data-admin-tab="overview">Overview</button>
+            <button type="button" class="filter-pill" data-admin-tab="orders">Orders</button>
+            <button type="button" class="filter-pill" data-admin-tab="menu">Menu &amp; Prices</button>
+            <button type="button" class="filter-pill" data-admin-tab="reservations">Reservations &amp; Hours</button>
+            <button type="button" class="filter-pill" data-admin-tab="coupons">Discounts</button>
+            <button type="button" class="filter-pill" data-admin-tab="content">Gallery &amp; Inbox</button>
+            <button type="button" class="filter-pill" data-admin-tab="settings">Delivery &amp; Payment</button>
+          </div>
+          <div id="admin-panel-host"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

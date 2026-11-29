@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Vivano Grill Red and Black Dining Ambience Illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171717"/>
+      <stop offset="55%" stop-color="#2a1214"/>
+      <stop offset="100%" stop-color="#171717"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="32%" r="52%">
+      <stop offset="0%" stop-color="#D6AD65" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#8B1E24" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#171717" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="lattice" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 24 H48 M24 0 V48 M8 8 H40 V40 H8 Z" fill="none" stroke="#D6AD65" stroke-opacity="0.14" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#lattice)"/>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+  <g stroke="#D6AD65" stroke-width="2" fill="none" opacity="0.85">
+    <line x1="320" y1="0" x2="320" y2="190"/>
+    <ellipse cx="320" cy="225" rx="44" ry="35" fill="#8B1E24"/>
+    <line x1="600" y1="0" x2="600" y2="155"/>
+    <ellipse cx="600" cy="195" rx="52" ry="40" fill="#B83235"/>
+    <line x1="880" y1="0" x2="880" y2="190"/>
+    <ellipse cx="880" cy="225" rx="44" ry="35" fill="#8B1E24"/>
+  </g>
+  <rect x="140" y="380" width="920" height="270" rx="22" fill="#242424" stroke="#D6AD65" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="170" y="410" width="860" height="210" rx="14" fill="#171717" stroke="#8B1E24" stroke-width="2"/>
+  <text x="600" y="495" text-anchor="middle" fill="#FFF7ED" font-family="Georgia, serif" font-size="52" font-weight="700" letter-spacing="8">VIVANO GRILL</text>
+  <text x="600" y="545" text-anchor="middle" fill="#D6AD65" font-family="Arial, sans-serif" font-size="22" letter-spacing="5">SHIBPUR · HOWRAH · RED &amp; BLACK DINING</text>
+  <text x="600" y="585" text-anchor="middle" fill="#C8BDB3" font-family="Arial, sans-serif" font-size="16">Illustrative Ambience Graphic — Replace with Restaurant Interior Photo in Admin</text>
+</svg>
